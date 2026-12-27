@@ -1,1 +1,8 @@
-a
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.yousef12221212_hub.twa",
+        "sha256_cert_fingerprints": ["6D:35:B9:5F:04:5C:2A:8F:1E:33:57:1B:81:84:EA:49:31:30:18:B6:A5:D1:26:85:BB:41:08:E8:03:E7:AF:D3"]
+      }
+    }]
